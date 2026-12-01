@@ -1,0 +1,6 @@
+{
+  "name": "ENH — Eye & Nose Specialized Hospital | مستشفى العين والأنف التخصصي",
+  "description": "الموقع الرسمي لمستشفى العين والأنف التخصصي (ENH) في صنعاء، اليمن — رعاية طبية متخصصة في طب وجراحة العيون والأنف والأذن والحنجرة والأسنان والبصريات والسمعيات منذ عام 2009.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
